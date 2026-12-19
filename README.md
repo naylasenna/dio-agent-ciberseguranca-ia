@@ -49,18 +49,13 @@ Os três testes verificam login comum, demonstração didática da falha no cód
 - **Risco:** em uma aplicação real, poderia afetar autenticação e dados.
 - **Correção:** uso de parâmetros `?` do SQLite e valores enviados separadamente.
 - **MITRE ATT&CK:** técnica [T1190](https://attack.mitre.org/techniques/T1190/) apenas quando a aplicação vulnerável é pública; não é um identificador exclusivo de SQL Injection.
-- **Resultado:** a verificação local está documentada nos testes; uma varredura do Hermes e os prints só podem ser confirmados quando o agente for executado.
+- **Resultado:** a verificação local está documentada nos testes.
 
 Leia a [análise do laboratório](docs/RELATORIO-EXEMPLO.md).
 
 ## 📸 Evidências para a entrega
+1. Opcional: print do terminal com os testes passando.
 
-1. Print da conversa do Hermes analisando `examples/app.py`.
-2. Print da conversa do Hermes revisando `examples/app_corrigido.py`.
-3. Print do Hermes perguntando contexto sobre o Ubuntu **antes de sugerir comandos**.
-4. Opcional: print do terminal com os testes passando.
-
-Os prompts estão em `docs/PROMPTS-PARA-PRINTS.md`. Guarde as imagens em `docs/evidencias/` e adicione ao README depois de capturar.
 
 ## 📚 Referências
 
