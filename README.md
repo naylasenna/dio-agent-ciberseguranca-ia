@@ -62,15 +62,6 @@ Leia a [análise do laboratório](docs/RELATORIO-EXEMPLO.md).
 
 Os prompts estão em `docs/PROMPTS-PARA-PRINTS.md`. Guarde as imagens em `docs/evidencias/` e adicione ao README depois de capturar.
 
-## ✅ Checklist
-
-- [x] Skill criada com `name`, `description` e README.
-- [x] Conhecimento, persona e tabela de skills preparados.
-- [x] Exemplos de SQL vulnerável e corrigido com teste local.
-- [x] Melhoria de relatório padronizado descrita.
-- [ ] Hermes executado pela estudante e prints reais capturados.
-- [ ] Repositório público criado na conta pessoal e link enviado na DIO.
-
 ## 📚 Referências
 
 - [Repositório base DIO Agent](https://github.com/digitalinnovationone/dio-agent)
